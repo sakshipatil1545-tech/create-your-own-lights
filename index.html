@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blindfold Rebirth Program | India's First One-Day Transformation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0f172a;
+            --secondary: #1e293b;
+            --accent: #f59e0b;
+            --accent-light: #fef3c7;
+            --text: #334155;
+            --text-light: #64748b;
+            --white: #ffffff;
+            --light-bg: #f8fafc;
+            --success: #10b981;
+            --radius: 12px;
+            --shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.1);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--primary);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--accent), #fbbf24);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+
+        .logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .logo-text span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            position: relative;
+            padding: 8px 0;
+            transition: var(--transition);
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, var(--accent), #fbbf24);
+            color: var(--primary);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+            box-shadow: 0 8px 20px rgba(245, 158, 11, 0.2);
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(245, 158, 11, 0.3);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+            box-shadow: none;
+        }
+
+        .cta-button.secondary:hover {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 180px 0 100px;
+            background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg-pattern {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 30%, rgba(245, 158, 11, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+
+        .badge-container {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: var(--white);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: var(--shadow);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .badge.primary {
+            background: linear-gradient(135deg, var(--accent), #fbbf24);
+            color: var(--primary);
+        }
+
+        .hero-title {
+            font-size: 3.8rem;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero-title span {
+            color: var(--accent);
+            position: relative;
+        }
+
+        .hero-title span:after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: var(--accent-light);
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--text);
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .hero-text {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .stats-bar {
+            display: flex;
+            gap: 40px;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-weight: 600;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Problems Section */
+        .problems-section {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .section-label {
+            display: inline-block;
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            font-size: 0.9rem;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .problem-card {
+            background-color: var(--light-bg);
+            border-radius: var(--radius);
+            padding: 40px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid transparent;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-light);
+        }
+
+        .problem-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--accent), #fbbf24);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .problem-card:hover:before {
+            opacity: 1;
+        }
+
+        .problem-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 24px;
+        }
+
+        .problem-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+        }
+
+        .problem-card p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .problem-tag {
+            display: inline-block;
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--accent);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        /* What is Program */
+        .program-section {
+            padding: 100px 0;
+            background-color: var(--light-bg);
+        }
+
+        .program-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .program-not {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+        }
+
+        .program-not h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .program-not h3 i {
+            color: #ef4444;
+        }
+
+        .not-list {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .not-list li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--text);
+        }
+
+        .not-list li i {
+            color: #ef4444;
+            font-size: 1.2rem;
+        }
+
+        .program-is {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: var(--radius);
+            padding: 40px;
+            color: white;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .program-is:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .program-is h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .program-is h3 i {
+            color: var(--accent);
+        }
+
+        .spots-info {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: var(--radius);
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .spots-count {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .spots-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .progress-bar {
+            height: 8px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 70%;
+            background-color: var(--accent);
+            border-radius: 4px;
+            animation: progressAnimation 2s ease-out;
+        }
+
+        @keyframes progressAnimation {
+            0% { width: 0%; }
+            100% { width: 70%; }
+        }
+
+        .program-is p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        /* Benefits Section */
+        .benefits-section {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background-color: var(--light-bg);
+            border-radius: var(--radius);
+            padding: 40px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .benefit-number {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent);
+            opacity: 0.2;
+            position: absolute;
+            top: 20px;
+            right: 30px;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .benefit-card p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .benefit-tags {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .benefit-tag {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--accent);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        /* Journey Timeline */
+        .journey-section {
+            padding: 100px 0;
+            background-color: var(--light-bg);
+        }
+
+        .journey-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .journey-timeline:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 30px;
+            width: 2px;
+            height: 100%;
+            background-color: var(--accent);
+            opacity: 0.3;
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .time-marker {
+            width: 60px;
+            flex-shrink: 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .time-circle {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent), #fbbf24);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .time-label {
+            font-weight: 600;
+            margin-top: 10px;
+            color: var(--accent);
+        }
+
+        .timeline-content {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-left: 30px;
+            flex: 1;
+            transition: var(--transition);
+        }
+
+        .timeline-content:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .timeline-content p {
+            color: var(--text-light);
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: var(--light-bg);
+            border-radius: var(--radius);
+            padding: 40px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .testimonial-content {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--text);
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .testimonial-content:before {
+            content: '"';
+            font-size: 5rem;
+            color: var(--accent);
+            opacity: 0.2;
+            position: absolute;
+            top: -30px;
+            left: -10px;
+            font-family: serif;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent), #fbbf24);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+        .author-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .author-info p {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Pricing */
+        .pricing-section {
+            padding: 100px 0;
+            background-color: var(--light-bg);
+        }
+
+        .pricing-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 50px 40px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card.recommended {
+            border: 2px solid var(--accent);
+            transform: scale(1.05);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .pricing-card.recommended:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+
+        .pricing-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background-color: var(--accent);
+            color: var(--primary);
+            padding: 8px 40px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transform: rotate(45deg);
+        }
+
+        .pricing-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .pricing-title {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .pricing-price {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .pricing-savings {
+            background-color: var(--accent-light);
+            color: var(--accent);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .pricing-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            color: var(--text);
+        }
+
+        .pricing-features li i {
+            color: var(--success);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 80px 0 40px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .footer-logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--accent), #fbbf24);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+
+        .footer-logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .footer-logo-text span {
+            color: var(--accent);
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 24px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .footer-heading {
+            font-size: 1.2rem;
+            margin-bottom: 24px;
+            color: white;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 8px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .program-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding: 150px 0 80px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .problems-grid,
+            .benefits-grid,
+            .testimonials-grid,
+            .pricing-container {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.recommended {
+                transform: scale(1);
+            }
+
+            .pricing-card.recommended:hover {
+                transform: translateY(-10px);
+            }
+
+            .journey-timeline:before {
+                left: 25px;
+            }
+
+            .time-marker {
+                width: 50px;
+            }
+
+            .time-circle {
+                width: 50px;
+                height: 50px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-eye-slash"></i>
+                </div>
+                <div class="logo-text">Blindfold<span>Rebirth</span></div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#problems">The Weight</a></li>
+                <li><a href="#program">The Program</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#pricing">Investment</a></li>
+            </ul>
+            
+            <a href="#pricing" class="cta-button">
+                <span>Book Your Spot</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-pattern"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge-container">
+                    <div class="badge">
+                        <i class="fas fa-award"></i>
+                        India's First • Since 2023
+                    </div>
+                    <div class="badge primary">
+                        <i class="fas fa-user-friends"></i>
+                        Only 25 Participants
+                    </div>
+                </div>
+                
+                <h1 class="hero-title">Create Your Own <span>Light</span></h1>
+                
+                <h2 class="hero-subtitle">India's First One-Day Blindfold Rebirth Program</h2>
+                
+                <p class="hero-text">
+                    A transformative residential immersion hosted by Motivational Chanakya (M. Mahendraa), philosopher, motivational speaker, and author of The 3C Effect. Join us in Pune for a profound journey inward with pure vegetarian nourishment throughout.
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="#pricing" class="cta-button">
+                        Start Your Inner Unlock Now
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#program" class="cta-button secondary">
+                        <span>Learn About The Program</span>
+                    </a>
+                </div>
+                
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">Hours of Transformation</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">30</div>
+                        <div class="stat-label">Limited Spots Only</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">9</div>
+                        <div class="stat-label">Spots Remaining</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section id="problems" class="problems-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Release Your Burden</div>
+                <h2 class="section-title">The Weight You've Been Carrying</h2>
+                <p class="section-subtitle">Break free from what's been holding you back from living your fullest life</p>
+            </div>
+            
+            <div class="problems-grid">
+                <div class="problem-card fade-in">
+                    <div class="problem-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Fear That Paralyzes</h3>
+                    <p>You know what you want but can't move forward. The fear whispers "not yet" every single time.</p>
+                    <div class="problem-tag">Keeps you stuck in hesitation</div>
+                </div>
+                
+                <div class="problem-card fade-in">
+                    <div class="problem-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Money Blocks</h3>
+                    <p>No matter how hard you work, abundance feels out of reach. Old stories keep replaying.</p>
+                    <div class="problem-tag">Generational patterns at play</div>
+                </div>
+                
+                <div class="problem-card fade-in">
+                    <div class="problem-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Overthinking Loops</h3>
+                    <p>Your mind won't quiet. Analysis becomes paralysis. You're exhausted from your own thoughts.</p>
+                    <div class="problem-tag">Mental exhaustion cycle</div>
+                </div>
+                
+                <div class="problem-card fade-in">
+                    <div class="problem-icon">
+                        <i class="fas fa-heart-broken"></i>
+                    </div>
+                    <h3>Emotional Pain</h3>
+                    <p>Past hurts live in your body. You've tried to move on, but the ache remains beneath the surface.</p>
+                    <div class="problem-tag">Stored in cellular memory</div>
+                </div>
+                
+                <div class="problem-card fade-in">
+                    <div class="problem-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Deep Loneliness</h3>
+                    <p>Even in rooms full of people, you feel disconnected. The isolation is becoming unbearable.</p>
+                    <div class="problem-tag">Existential disconnection</div>
+                </div>
+                
+                <div class="problem-card fade-in">
+                    <div class="problem-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Relationship Wounds</h3>
+                    <p>Trust feels impossible. You keep attracting the same patterns, the same heartbreak, again and again.</p>
+                    <div class="problem-tag">Pattern repetition cycle</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is Program -->
+    <section id="program" class="program-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Understanding The Journey</div>
+                <h2 class="section-title">What This Program Is</h2>
+                <p class="section-subtitle">This is not another workshop. This is a complete inner transformation.</p>
+            </div>
+            
+            <div class="program-container">
+                <div class="program-not fade-in">
+                    <h3><i class="fas fa-times-circle"></i> What It's NOT</h3>
+                    <ul class="not-list">
+                        <li><i class="fas fa-times"></i> Not a workshop - No superficial activities</li>
+                        <li><i class="fas fa-times"></i> Not a seminar - No passive listening</li>
+                        <li><i class="fas fa-times"></i> Not motivation - No temporary inspiration</li>
+                    </ul>
+                    <p>This program rejects surface-level solutions and quick fixes that don't create lasting change.</p>
+                </div>
+                
+                <div class="program-is fade-in">
+                    <h3><i class="fas fa-check-circle"></i> What It IS</h3>
+                    
+                    <div class="spots-info">
+                        <div class="spots-count">9/30</div>
+                        <div class="spots-label">spots remaining</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="spots-label">70% filled</div>
+                    </div>
+                    
+                    <p><strong>Something that changes you from within.</strong></p>
+                    <p>This is a guided inner journey. Disconnect from the outer world to reconnect with your inner truth. Experience a once-in-a-lifetime rebirth that awakens the light you've carried all along.</p>
+                    
+                    <a href="#pricing" class="cta-button" style="margin-top: 30px; background: white; color: var(--primary);">
+                        <span>Secure Your Spot</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Transformational Outcomes</div>
+                <h2 class="section-title">Key Benefits</h2>
+                <p class="section-subtitle">Transformational outcomes you'll experience after your 25-hour rebirth journey</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">01</div>
+                    <h3>Deep Life Clarity</h3>
+                    <p>See through confusion and uncertainty. Gain crystal-clear understanding of your life's purpose, values, and direction.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Purpose alignment</div>
+                        <div class="benefit-tag">Future vision clarity</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">02</div>
+                    <h3>Stronger Inner Stability</h3>
+                    <p>Develop an unshakeable foundation within. Remain centered and grounded even amidst life's storms and challenges.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Emotional grounding</div>
+                        <div class="benefit-tag">Resilience building</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">03</div>
+                    <h3>Emotional Lightness</h3>
+                    <p>Release heavy emotional baggage. Experience freedom from past burdens and move through life with renewed lightness.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Burden release</div>
+                        <div class="benefit-tag">Freedom feeling</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">04</div>
+                    <h3>Clear Personal Direction</h3>
+                    <p>Find your true north. Move forward with conviction knowing exactly what steps to take toward your authentic life.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Path clarity</div>
+                        <div class="benefit-tag">Next step certainty</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">05</div>
+                    <h3>Renewed Sense of Purpose</h3>
+                    <p>Rediscover your 'why'. Connect with a deep, meaningful purpose that fuels your daily actions with passion and intention.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Passion reignition</div>
+                        <div class="benefit-tag">Meaningful goals</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">06</div>
+                    <h3>Inner Discipline & Focus</h3>
+                    <p>Cultivate mental mastery. Develop the ability to concentrate deeply and maintain consistent progress toward your goals.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Laser focus</div>
+                        <div class="benefit-tag">Mental strength</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">07</div>
+                    <h3>Confidence in Personal Decisions</h3>
+                    <p>Trust your inner wisdom. Make choices aligned with your truth, free from doubt and second-guessing.</p>
+                    <div class="benefit-tags">
+                        <div class="benefit-tag">Decision certainty</div>
+                        <div class="benefit-tag">Inner authority</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section id="journey" class="journey-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Your Transformation Process</div>
+                <h2 class="section-title">Your 25-Hour Transformation Journey</h2>
+                <p class="section-subtitle">Experience India's first blindfold rebirth program through this carefully crafted journey</p>
+            </div>
+            
+            <div class="journey-timeline">
+                <div class="timeline-item fade-in">
+                    <div class="time-marker">
+                        <div class="time-circle">1</div>
+                        <div class="time-label">8:00 AM</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Safe Entry</h3>
+                        <p>Medical clearance ensures your safety. You're paired with a buddy who stays with you throughout. This is your foundation of trust. A safe container for your transformation journey begins here. Ayurvedic massage releases stored tension from your body. You begin to feel, not think.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="time-marker">
+                        <div class="time-circle">2</div>
+                        <div class="time-label">9:00 AM</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Blindfold Begins</h3>
+                        <p>The blindfold goes on. The journey inward truly begins as external distractions fade away.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="time-marker">
+                        <div class="time-circle">3</div>
+                        <div class="time-label">2:00 PM</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Forgiveness Ritual</h3>
+                        <p>Ho'oponopono ceremony guides you through releasing resentment toward others. And toward yourself. The weight starts lifting as forgiveness flows through you.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="time-marker">
+                        <div class="time-circle">4</div>
+                        <div class="time-label">6:00 PM</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Letter Burn</h3>
+                        <p>You write what you're leaving behind. Then you burn it. Watch your old story turn to ash. This moment changes everything. A powerful ritual of release and transformation.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="time-marker">
+                        <div class="time-circle">5</div>
+                        <div class="time-label">10:00 PM</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Blindfold Sleep</h3>
+                        <p>You rest in darkness with support nearby. Your subconscious processes while you sleep. And rewires while you sleep. Deep healing happens here in the silence of night.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item fade-in">
+                    <div class="time-marker">
+                        <div class="time-circle">6</div>
+                        <div class="time-label">9:00 AM</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Rebirth Morning</h3>
+                        <p>The blindfold comes off. You're not the same person who walked in 25 hours ago. You see yourself—and the world—completely differently. A new perspective dawns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Real Transformations</div>
+                <h2 class="section-title">Transformations That Speak for Themselves</h2>
+                <p class="section-subtitle">Real stories from real people who experienced the blindfold rebirth transformation</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        "I came in carrying ten years of relationship pain and the belief that I'd never trust again. I left as someone who finally forgives—myself most of all. I can breathe now."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <h4>Sarah, 32</h4>
+                            <p>Relationship Healing</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        "I walked in trapped in money scarcity and fear of failure. I burned those stories. I walked out knowing my worth isn't tied to my bank account. I feel free."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <h4>Rohan, 41</h4>
+                            <p>Money Blocks Release</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-content">
+                        "Overthinking had stolen years of my life. The blindfold forced me to feel instead of analyze. For the first time, I trust my body's wisdom. I'm not stuck anymore."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div class="author-info">
+                            <h4>Priya, 28</h4>
+                            <p>Overthinking Breakthrough</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <div class="badge" style="background-color: var(--accent-light); color: var(--accent);">
+                    <i class="fas fa-check-circle"></i>
+                    Every story is authentic and shared with permission
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Your Investment</div>
+                <h2 class="section-title">Your Rebirth Begins January 2-3, 2026</h2>
+                <p class="section-subtitle">The final step toward your complete transformation. 2026 awaits your rebirth.</p>
+            </div>
+            
+            <div class="pricing-container">
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Regular Investment</h3>
+                        <div class="pricing-price">₹12,999</div>
+                        <p>Standard Pricing</p>
+                    </div>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Full access to the complete 25-hour rebirth experience</li>
+                        <li><i class="fas fa-check"></i> All transformation materials included</li>
+                        <li><i class="fas fa-check"></i> Same deep transformation results</li>
+                        <li><i class="fas fa-check"></i> Personal buddy system support</li>
+                        <li><i class="fas fa-check"></i> Three sattvik vegetarian meals</li>
+                    </ul>
+                    
+                    <a href="#" class="cta-button" style="width: 100%; text-align: center; justify-content: center;">
+                        <span>Book Regular Spot</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <p style="text-align: center; margin-top: 20px; font-size: 0.9rem; color: var(--text-light);">
+                        Available until all spots are filled
+                    </p>
+                </div>
+                
+                <div class="pricing-card recommended fade-in">
+                    <div class="pricing-badge">RECOMMENDED</div>
+                    
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Early Bird Investment</h3>
+                        <div class="pricing-price">₹9,999</div>
+                        <div class="pricing-savings">Save ₹3,000</div>
+                        <p>Limited Time Pricing</p>
+                    </div>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Regular Investment</li>
+                        <li><i class="fas fa-check"></i> Early commitment = deeper transformation preparation</li>
+                        <li><i class="fas fa-check"></i> Priority access to preparation materials</li>
+                        <li><i class="fas fa-check"></i> Special early bird bonus materials</li>
+                        <li><i class="fas fa-check"></i> Exclusive pre-program meditation series</li>
+                    </ul>
+                    
+                    <a href="#" class="cta-button" style="width: 100%; text-align: center; justify-content: center; background: var(--accent); color: var(--primary);">
+                        <span>Book Early Bird Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <p style="text-align: center; margin-top: 20px; font-size: 0.9rem; color: var(--text-light);">
+                        <i class="fas fa-exclamation-circle" style="color: var(--accent);"></i> Only 10 early bird spots remaining
+                    </p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                <div class="badge" style="background-color: var(--accent-light); color: var(--accent); font-size: 1rem; padding: 12px 30px;">
+                    <i class="fas fa-shield-alt"></i>
+                    100% money-back guarantee if you complete medical clearance but are not approved
+                </div>
+                
+                <div style="margin-top: 40px;">
+                    <div class="stat-number" style="display: inline-block; margin-right: 30px;">10/30</div>
+                    <div class="stat-label" style="display: inline-block;">spots remaining • 33% filled</div>
+                </div>
+                
+                <p style="margin-top: 30px; font-size: 1.2rem; color: var(--text); font-weight: 600;">
+                    Ready to Rebuild Yourself from Inside?
+                </p>
+                
+                <a href="#" class="cta-button" style="margin-top: 20px;">
+                    <span>Book Your Rebirth Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                
+                <p style="margin-top: 30px; color: var(--text-light);">
+                    Questions? <a href="#" style="color: var(--accent); font-weight: 600;">WhatsApp Us</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <i class="fas fa-eye-slash"></i>
+                        </div>
+                        <div class="footer-logo-text">Blindfold<span>Rebirth</span></div>
+                    </div>
+                    <p>India's First One-Day Blindfold Rebirth Program. A transformative residential immersion hosted by Motivational Chanakya (M. Mahendraa).</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#problems">The Weight You Carry</a></li>
+                        <li><a href="#program">The Program</a></li>
+                        <li><a href="#benefits">Key Benefits</a></li>
+                        <li><a href="#journey">Transformation Journey</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#pricing">Investment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">Program Details</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Safety & Protocols</a></li>
+                        <li><a href="#">What to Bring</a></li>
+                        <li><a href="#">Venue Information</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:info@blindfoldrebirth.com"><i class="fas fa-envelope"></i> info@blindfoldrebirth.com</a></li>
+                        <li><a href="tel:+911234567890"><i class="fas fa-phone"></i> +91 12345 67890</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra, India</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Blindfold Rebirth Program. All rights reserved.</p>
+                <p style="margin-top: 10px;">Create Your Own Light | India's First Blindfold Rebirth Program</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+                header.style.padding = '15px 0';
+            } else {
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.05)';
+                header.style.padding = '20px 0';
+            }
+        });
+
+        // Scroll animations
+        function checkScroll() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            fadeElements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+        
+        // Initial check
+        window.addEventListener('load', checkScroll);
+        window.addEventListener('scroll', checkScroll);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Animate stats with counting effect
+        function animateStats() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            const statsSection = document.querySelector('.hero');
+            const sectionPosition = statsSection.getBoundingClientRect().bottom;
+            const screenPosition = window.innerHeight / 1.3;
+            
+            if (sectionPosition < screenPosition) {
+                statNumbers.forEach(stat => {
+                    const finalValue = parseInt(stat.textContent);
+                    let currentValue = 0;
+                    const increment = finalValue / 30;
+                    const timer = setInterval(() => {
+                        currentValue += increment;
+                        if (currentValue >= finalValue) {
+                            currentValue = finalValue;
+                            clearInterval(timer);
+                        }
+                        stat.textContent = Math.floor(currentValue);
+                    }, 40);
+                });
+                
+                // Remove event listener after animation
+                window.removeEventListener('scroll', animateStats);
+            }
+        }
+        
+        window.addEventListener('scroll', animateStats);
+        
+        // Add hover effect to cards
+        const cards = document.querySelectorAll('.problem-card, .benefit-card, .testimonial-card, .pricing-card');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.zIndex = '10';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.zIndex = '1';
+            });
+        });
+    </script>
+</body>
+</html>
